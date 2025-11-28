@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/projet.css">
+    <link rel="icon" type="image/png" href="img/logo_64.png">
+</head>
+<body>
+
+<header>
+    <h1>Mes <span>Projets</span></h1>
+    <p>Explorez mes réalisations techniques</p>
+</header>
+
+<div class="controls-section">
+    <div class="search-wrapper">
+        <input type="text" id="searchInput" class="search-input" placeholder="Rechercher un projet, une techno...">
+    </div>
+
+    <div class="filters-container">
+        <div class="filter-group">
+            <span class="filter-label">Langages</span>
+            <div id="lang-filters" style="display:contents"></div>
+        </div>
+
+        <div class="filter-group">
+            <span class="filter-label">Logiciels</span>
+            <div id="soft-filters" style="display:contents"></div>
+        </div>
+
+        <div class="filter-group">
+            <span class="filter-label">Projet</span>
+            <div id="type-filters" style="display:contents"></div>
+        </div>
+    </div>
+
+    <button class="reset-btn" onclick="resetFilters()">Réinitialiser les filtres</button>
+</div>
+
+<section class="gallery-container" id="gallery">
+</section>
+
+<div class="modal-overlay" id="modal">
+    <div class="modal-box">
+        <div class="close-modal" onclick="closeModal()">×</div>
+        <div class="modal-scroll">
+        </div>
+    </div>
+</div>
+
+<script src="script/projet.js"></script>
+</body>
+</html>
